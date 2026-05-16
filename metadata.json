@@ -1,0 +1,6 @@
+{
+  "name": "Supply Chain Hero",
+  "description": "An interactive supply chain simulation game for kids to learn how food travels from farm to table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
